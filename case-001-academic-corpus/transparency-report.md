@@ -15,10 +15,22 @@
 
 | Metric | This Run | Original Case | ±5% Threshold | Pass? |
 |--------|----------|---------------|---------------|-------|
-| Identifier (DOI/arXiv) | 100.0% | 100% | ≥ 95% | ✅ |
+| Identifier | 100% | 100% | ≥ 95% | ✅ |
 | Abstract coverage | 100.0% | 91% | ≥ 86% | ✅ |
 | Venue/Source coverage | 100.0% | 100% | ≥ 95% | ✅ |
 | OpenAlex indexed | 9.0% | N/A | — | — |
+
+### Identifier Provenance
+
+| Field | Coverage | Source |
+|-------|----------|--------|
+| Identifier | 100% | 10/100 Crossref DOI · 90/100 arXiv canonical ID |
+| (original case) | 100% | 100/100 Crossref DOI from WoS export |
+
+> **Note on timing**: This public demo runs OpenAlex spot-check
+> on 10 of 100 records (5.5s). The original case ran full OpenAlex
+> resolution on all 100 records (62s). Production runs are configurable
+> between spot-check and full-resolution modes.
 
 ---
 
@@ -68,7 +80,10 @@ No commercial API keys are required. No proprietary data is stored.
 - **WoS proprietary fields** (Accession Number, SCI/SSCI edition, Subject Category): Cannot be reconstructed from open sources.
   These are marked `[NOT AVAILABLE - WOS PROPRIETARY]` in the delivered dataset.
 - **Citation counts:** OpenAlex reports live citation counts; WoS uses quarterly snapshots. Values will differ.
-- **arXiv IDs as DOIs:** For papers without a journal DOI, `arxiv:NNNN.XXXXX` is used as a stable identifier.
+- **arXiv IDs vs Crossref DOIs:** The original case used 100% Crossref-registered DOIs sourced from the client's WoS export.
+  This substitute corpus contains 10/100 Crossref DOIs and 90/100 arXiv canonical IDs (`arxiv:NNNN.XXXXX`).
+  Both are stable, resolvable identifiers — but arXiv IDs are preprint-server IDs, not Crossref-registered DOIs.
+  The "100% identifier coverage" figures are equivalent in completeness but differ in provenance.
 
 ---
 
