@@ -1,0 +1,19 @@
+{
+  "generated": "2026-05-22T16:29:14.843159",
+  "corpus": "arXiv cs.LG/cs.CL/stat.ML 2010-2015 (100 papers)",
+  "original_case": "UW-001 (anonymized)",
+  "timing_seconds": 5.5,
+  "api_calls_openalex": 2,
+  "coverage": {
+    "doi_pct": 100.0,
+    "abstract_pct": 100.0,
+    "source_pct": 100.0,
+    "openalex_lookup_pct": 9.0
+  },
+  "original_metrics": {
+    "doi_pct": 100.0,
+    "jcr_quartile_pct": 100.0,
+    "abstract_pct": 91.0
+  },
+  "within_5pct_tolerance": true
+}
