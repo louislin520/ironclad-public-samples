@@ -41,7 +41,7 @@ python reproduce.py
 
 ## Contact
 
-- **Upwork:** [Upwork profile](https://www.upwork.com/freelancers/~01a2b3c4d5e6f7) *(replace with real URL)*
+- **Upwork:** [Louis Lin](https://www.upwork.com/freelancers/~01e868c3fd4f04d44b)
 - **Issues / inquiries:** [Open an issue](.github/ISSUE_TEMPLATE/inquiry.md)
 
 ## License
